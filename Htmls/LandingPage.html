@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../CSS/LandingPage/style.css" />
+</head>
+<body>
+
+<!--  NAV  -->
+<nav>
+  <a href="#" class="nav-logo">
+    <img src="../IMG/LandingPage/WOOFLogoDesc.png" alt="Woof" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#parcerias">Parcerias</a></li>
+    <li><a href="#ajudar">Como Ajudar</a></li>
+  </ul>
+  <div class="nav-search">
+    <ion-icon name="search-outline"></ion-icon>
+    <input type="text" placeholder="Pesquisar…" />
+  </div>
+</nav>
+
+<!--  Carrosel  -->
+<section class="hero" id="home">
+  <div class="carrosel" id="carrosel">
+
+    <div class="slide slide-1">
+      <div class="shape"></div>
+      <div class="slide-content">
+        <span class="slide-tag">Novidade</span>
+        <h2>Por que nos ajudar?</h2>
+        <p>O projeto Woof visa melhorar a comunicação entre ONGs e pessoas para salvar animais em situações de risco,
+            sabemos que várias dessas organizações trabalham sem fundos, buscamos unir pessoas para ajuda-las a salvar cada vez mais animais vulneráveis.
+        </p>
+        <a href="#" class="slide-cta">Saiba mais</a>
+      </div>
+    </div>
+
+    <div class="slide slide-2">
+      <div class="shape"></div>
+      <div class="slide-content">
+        <span class="slide-tag">Em andamento</span>
+        <h2>Nossos projetos estão transformando a vida de animais</h2>
+        <p>Conheça as iniciativas que estamos desenvolvendo em parceria com as organizações.</p>
+        <a href="#projetos" class="slide-cta">Ver projetos</a>
+      </div>
+    </div>
+
+    <div class="slide slide-3">
+      <div class="shape"></div>
+      <div class="slide-content">
+        <span class="slide-tag">Parcerias</span>
+        <h2>Juntos chegamos mais longe</h2>
+        <p>Organizações que acreditam na nossa missão e caminham conosco.</p>
+        <a href="#parcerias" class="slide-cta">Nossas parcerias</a>
+      </div>
+    </div>
+
+    <div class="slide slide-4">
+      <div class="shape"></div>
+      <div class="slide-content">
+        <span class="slide-tag">Faça parte</span>
+        <h2>Você também pode fazer a diferença</h2>
+        <p>Descubra como contribuir com tempo, recursos ou ideias para o nosso trabalho.</p>
+        <a href="#ajudar" class="slide-cta">Como ajudar</a>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carrosel-btn prev" id="prev" aria-label="Anterior">
+        <ion-icon name="arrow-back-outline"></ion-icon>
+  
+  </button>
+  <button class="carrosel-btn next" id="next" aria-label="Próximo">
+<ion-icon name="arrow-forward-outline"></ion-icon>
+  </button>
+
+  <div class="carrosel-dots" id="dots">
+    <button class="dot active" data-i="0"></button>
+    <button class="dot" data-i="1"></button>
+    <button class="dot" data-i="2"></button>
+    <button class="dot" data-i="3"></button>
+  </div>
+</section>
+
+<!--  CONTEÚDO PRINCIPZL  -->
+<section class="main-section" id="projetos">
+  <span class="section-label">Sobre nós</span>
+  <h1>O que fazemos e por que isso importa</h1>
+  <p class="lead">
+    Somos uma organização dedicada a salvar animais. Acreditamos que pequenas ações, quando somadas,
+    têm o poder de transformar a realidade deles. Nosso trabalho conecta pessoas de todos os lugares com as organizações,
+    para gerar impacto real na área que atuam e melhorar a forma que atuam com nossos projetos.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">
+      <ion-icon name="list-outline"></ion-icon>
+      </div>
+      <h3>Nossos Projetos</h3>
+      <p>Iniciativas em andamento que geram impacto direto na vida de animais e nas organizações participantes.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">
+      <ion-icon name="people-outline"></ion-icon>
+      </div>
+      <h3>Parcerias</h3>
+      <p>Grupos ou pessoas que acreditam na missão e contribuem com recursos ou visibilidade.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">
+       <ion-icon name="heart-outline"></ion-icon>
+      </div>
+      <h3>Como Ajudar</h3>
+      <p>Existem diversas formas de contribuir: voluntariando-se, doações ou simplesmente divulgando o nosso trabalho.</p>
+    </div>
+  </div>
+</section>
+
+<!--  BANNER SOBRE  -->
+<section class="about-banner" id="ajudar">
+  <h2>Uma causa que une pessoas em torno de um propósito comum</h2>
+  <p>
+    Desde 2026, trabalhamos para ajudar na comunicação entre ONGs e pessoas. Cada organização importa,
+    cada animal importa, cada contribuição faz a diferença.
+  </p>
+  <div class="about-stats">
+    <div class="stat">
+      <span class="stat-num">0</span>
+      <span class="stat-label">Animais impactados</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">0</span>
+      <span class="stat-label">Projetos ativos</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">0</span>
+      <span class="stat-label">Parceiros</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">0</span>
+      <span class="stat-label">Anos de atuação</span>
+    </div>
+  </div>
+</section>
+
+<!--  FOOTER  -->
+<footer id="parcerias">
+  <div class="footer-grid">
+
+    <!-- Marca Woof -->
+    <div class="footer-brand">
+      <span class="logo">Woof</span>
+      <p>Transformando a realidade de animais através da colaboração e comprometimento com as pessoas.</p>
+    </div>
+
+    <!-- Links rápidos -->
+    <div class="footer-col">
+      <h4>Links rápidos</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#parcerias">Parcerias</a></li>
+        <li><a href="#ajudar">Como ajudar</a></li>
+        <li><a href="#">Transparência</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <!-- Dúvidas frequentes -->
+    <div class="footer-col">
+      <h4>Dúvidas frequentes</h4>
+      <ul>
+        <li><a href="#">Como funciona?</a></li>
+        <li><a href="#">Posso ser voluntário?</a></li>
+        <li><a href="#">Onde atua?</a></li>
+        <li><a href="#">Como acompanhar?</a></li>
+        <li><a href="#">Central de ajuda</a></li>
+      </ul>
+    </div>
+
+    <!-- Contato -->
+    <div class="footer-col">
+      <h4>Entre em contato</h4>
+      <ul>
+        <li><a href="mailto:contato@ong.org">contato@ong.org</a></li>
+        <li><a href="tel:+5511000000000">(11) 00000-0000</a></li>
+        <li><a href="#">Formulário para contato</a></li>
+        <li><a href="#">Trabalhe conosco</a></li>
+      </ul>
+      <div class="app-badges">
+        <a href="#" class="app-badge">
+         <ion-icon name="logo-apple-appstore"></ion-icon>
+          App Store
+        </a>
+        <a href="#" class="app-badge">
+        <ion-icon name="logo-google-playstore"></ion-icon>
+          Google Play
+        </a>
+      </div>
+    </div>
+
+    <!-- Redes sociais -->
+    <div class="footer-col">
+      <h4>Redes sociais</h4>
+      <div class="social-icons">
+        <a href="#" class="social-btn" aria-label="Instagram">
+          <ion-icon name="logo-instagram"></ion-icon>
+        </a>
+        <a href="#" class="social-btn" aria-label="Facebook">
+        <ion-icon name="logo-facebook"></ion-icon>
+        </a>
+        <a href="#" class="social-btn" aria-label="LinkedIn">
+          <ion-icon name="logo-linkedin"></ion-icon>
+        </a>
+        <a href="#" class="social-btn" aria-label="YouTube">
+          <ion-icon name="logo-youtube"></ion-icon>
+        </a>
+        <a href="#" class="social-btn" aria-label="Twitter">
+       <ion-icon name="logo-twitter"></ion-icon>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Woof. Todos os direitos reservados.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Política de privacidade</a>
+      <a href="#">Termos de uso</a>
+      <a href="#">Cookies</a>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script src="../JS/LandingPage/app.js"></script>
+</body>
+</html>
